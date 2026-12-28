@@ -1,6 +1,6 @@
 # Hi, I'm JL 👋
 
-Computer Engineering student at Madonna University, Nigeria, focused on **embedded systems**.
+1st Class Computer Engineering student at Madonna University, Nigeria, focused on **embedded systems**.
 
 ## What I'm working on
 - Learning C and C++ for low-level programming
