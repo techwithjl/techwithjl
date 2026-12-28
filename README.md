@@ -1,4 +1,4 @@
-# Hi, I'm JL 👋
+# Hi, I'm Josephlast 👋
 
 1st Class Computer Engineering student at Madonna University, Nigeria, focused on **embedded systems**.
 
